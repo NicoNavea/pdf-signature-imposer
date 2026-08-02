@@ -73,3 +73,18 @@ domesticas normalmente conviene `--paper a4` o `--paper letter`.
 $env:PYTHONPATH="src"
 python -m unittest discover -s tests
 ```
+
+## Publicar en GitHub
+
+Si `gh auth status` muestra una sesion valida, publica el proyecto en tu perfil:
+
+```powershell
+.\scripts\publish.ps1
+```
+
+Por defecto crea y empuja `NicoNavea/pdf-signature-imposer` como repositorio
+publico. Puedes cambiarlo asi:
+
+```powershell
+.\scripts\publish.ps1 -RepoName otro-nombre -Visibility private
+```
