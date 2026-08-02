@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pdf-signature-imposer"
+version = "0.1.0"
+description = "Impose PDFs into printable duplex signatures for bookbinding practice."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "nnave" }
+]
+dependencies = [
+  "pypdf>=4.0"
+]
+
+[project.scripts]
+pdf-signature-imposer = "pdf_signature_imposer.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pdf_signature_imposer"]
